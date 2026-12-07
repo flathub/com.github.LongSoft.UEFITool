@@ -18,8 +18,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/LongSoft/UEFITool
-        tag: A76
-        commit: 2e663c49b4ea21a87bb02b2eefdf4e5e11c09b4b
+        tag: A77
+        commit: 178e860e049d11148ba270229587dd2c7970baf3
         x-checker-data:
           type: git
           tag-pattern: (^A\d+$)
