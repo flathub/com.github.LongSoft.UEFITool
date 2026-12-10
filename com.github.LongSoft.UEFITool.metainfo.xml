@@ -21,9 +21,12 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="A78" date="2026-12-10">
+      <description></description>
+    </release>
     <release version="A77" date="2026-12-01">
       <url type="details">https://github.com/LongSoft/UEFITool/releases/tag/A77</url>
-      <description></description>
+      <description/>
     </release>
     <release version="A76" date="2026-10-25">
       <description/>
